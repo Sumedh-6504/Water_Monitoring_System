@@ -9,6 +9,7 @@
 [![Arduino](https://img.shields.io/badge/Arduino-IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![Twilio](https://img.shields.io/badge/Twilio-SMS_Alerts-F22F46?style=for-the-badge&logo=twilio&logoColor=white)](https://www.twilio.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/🔴_Live_Demo-ThingSpeak_Dashboard-ff6b35?style=for-the-badge)](https://thingspeak.mathworks.com/channels/2948757)
 
 <br/>
 
@@ -27,6 +28,7 @@ An **ESP32-based IoT system** that continuously monitors water quality parameter
 ## 📋 Table of Contents
 
 - [Overview](#-overview)
+- [Live Deployment](#-live-deployment)
 - [Key Features](#-key-features)
 - [System Architecture](#-system-architecture)
 - [Hardware Components](#-hardware-components)
@@ -55,6 +57,28 @@ This project addresses that gap by building a **low-cost, IoT-enabled water qual
 - Costs under **₹2,000 (~$25)** in total hardware
 
 > **SDG Alignment**: This project directly supports **UN Sustainable Development Goal 6 — Clean Water and Sanitation**.
+
+---
+
+## 🌐 Live Deployment
+
+<div align="center">
+
+### 👉 [**View the Live ThingSpeak Dashboard →**](https://thingspeak.mathworks.com/channels/2948757)
+
+</div>
+
+The system is deployed and publicly accessible on **ThingSpeak** (Channel ID: `2948757`). You can explore:
+
+| Resource | Link |
+|----------|------|
+| 📊 **Live Dashboard** | [thingspeak.mathworks.com/channels/2948757](https://thingspeak.mathworks.com/channels/2948757) |
+| 📈 **TDS Chart (Field 1)** | [Live TDS Graph](https://thingspeak.com/channels/2948757/charts/1?bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&type=line&update=15) |
+| 📉 **Turbidity Chart (Field 2)** | [Live Turbidity Graph](https://thingspeak.com/channels/2948757/charts/2?bgcolor=%23ffffff&color=%23d62020&dynamic=true&results=60&type=line&update=15) |
+| 🔄 **Raw Data (JSON)** | [Feed JSON](https://thingspeak.mathworks.com/channels/2948757/feed.json) |
+| 📁 **Raw Data (CSV)** | [Feed CSV](https://thingspeak.mathworks.com/channels/2948757/feed.csv) |
+
+> **Note**: The dashboard updates in real-time when the ESP32 hardware is powered on and connected to Wi-Fi.
 
 ---
 
